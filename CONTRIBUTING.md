@@ -11,7 +11,7 @@ Windhawk makes developing and testing mods straightforward without needing a hea
 1. **Install Windhawk**: Download and install Windhawk from [windhawk.net](https://windhawk.net/).
 2. **Open the Mod Editor**:
    - In Windhawk, go to the top-right menu (three dots `...`) > **Advanced** > **Create Local Mod**.
-   - Paste the contents of [`windows11-app-specific-taskbar-hider.wh.cpp`](../windows11-app-specific-taskbar-hider.wh.cpp).
+   - Paste the contents of [`windows11-app-specific-taskbar-hider.wh.cpp`](windows11-app-specific-taskbar-hider.wh.cpp).
 3. **Compile & Test**:
    - Click **Compile Mod**. Windhawk compiles the C++ code using its bundled toolchain and injects it into `explorer.exe`.
    - Check the **Logs** tab in Windhawk to verify hook initialization and condition updates.
